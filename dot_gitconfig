@@ -1,0 +1,29 @@
+[alias]
+	st = status
+	co = checkout
+	ci = commit
+	br = branch
+	ps = push
+	pl = pull
+	rb = rebase
+	cbr = checkout -b
+	can = commit --amend --no-edit
+	ca = commit --amend
+	cm = commit -m
+	d = diff
+	ds = diff --staged
+	sw = switch -
+[user]
+	name = seoulection
+	email = 6445410+seoulection@users.noreply.github.com
+[push]
+	autoSetupRemote = true
+[init]
+	defaultBranch = main
+[filter "lfs"]
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+[core]
+	editor = nvim
